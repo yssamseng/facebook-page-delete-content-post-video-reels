@@ -1,0 +1,7 @@
+# Facebook Page Post Deletion Tool Dependencies
+
+# HTTP client library for making API requests to Facebook Graph API
+requests>=2.31.0
+
+# Environment variable management from .env files
+python-dotenv>=1.0.0
